@@ -106,6 +106,7 @@ on:
           - "waveshare-c5-tft"
           - "waveshare-c5-35"
           - "xk404"
+          - "ng-hacklet-s3-display"
 
 jobs:
   compile_selected:
