@@ -194,7 +194,7 @@ jobs:
         with:
           name: Bruce-${{ env.SELECTED_ENV }}
           path: Bruce-*.*
-          retention-days: 1
+          retention-days: 7
           if-no-files-found: error
 
       - name: Display Build Info
